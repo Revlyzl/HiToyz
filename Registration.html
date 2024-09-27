@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link 
+    rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" 
+    integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" 
+    crossorigin="anonymous" 
+    referrerpolicsy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"/>
+
+    <!-- <link rel="stylesheet" href="https://unpkg.com/swiper@7/swiper-bundle.min.css"/> -->
+
+    <title>HiToyz Website</title>
+    <link rel="stylesheet" href="/Registration.css">
+    
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo"></i>HiToyz</a>
+        <nav class="navbar">
+            <a href="/HiToyz Design.html">Home</a>
+            <a href="/HiToyz Product.html">Products</a>
+            <a href="/HiToyz Gallery.html">Gallery</a>
+            <a href="/HiToyz Event.html">Event</a>
+            <a href="/Registration.html">Register</a>
+        </nav>
+
+        <div class="icons">
+            <div class="fas fa-bars" id="menu-btn"></div>
+            <div class="fas fa-search" id="search-btn"></div>
+            <div class="fas fa-shopping-cart" id="cart-btn"></div>
+            <div class="fas fa-user" id="login-btn"></div>
+        </div>
+
+        <form action="" class="search-form">
+            <input type="search" id= "search-box " placeholder="search here...">
+            <label for="search-box" class="fas fa-search"></label>
+        </form>
+
+        <div class="shopping-cart">
+            <div class="box">
+                <i class="fas fa-trash"></i>
+                <img src="/AsetAoL/cart-img-1.png" alt="" style="width: 20%; height: auto;">
+                <div class="content">
+                    <h3>Batman & Superman Figure</h3>
+                    <span class="price">Rp.750.000/-</span>
+                    <span class="quantity">qty : 1</span>
+                </div>
+            </div>
+
+            <div class="box">
+                <i class="fas fa-trash"></i>
+                <img src="/AsetAoL/cart-img-2.png" alt="" style="width: 20%; height: auto;">
+                <div class="content">
+                    <h3>Himiko Toga Figure</h3>
+                    <span class="price">Rp.350.000/-</span>
+                    <span class="quantity">qty : 1</span>
+                </div>
+            </div>
+
+            <div class="box">
+                <i class="fas fa-trash"></i>
+                <img src="/AsetAoL/cart-img-3.png" alt="" style="width: 20%; height: auto;">
+                <div class="content">
+                    <h3>Kyojuro Rengoku Figure</h3>
+                    <span class="price">Rp.300.000/-</span>
+                    <span class="quantity">qty : 1</span>
+                </div>
+            </div>
+            <div class="total">total : Rp.1.400.000/-</div>
+            <a href="#" class="btn">check out</a>
+        </div>
+
+        <form action="" class="login-form">
+            <h3>login now</h3>
+            <input type="email" placeholder="your email" class="box">
+            <input type="password" placeholder="your password" class="box">
+            <p>forget your password <a href="#">click here</a></p>
+            <p>don't have an account <a href="#">create now</a></p>
+            <input type="submit" value="login now" class="btn">
+        </form>
+
+    </header>
+
+    <!-- registration -->
+    <section class="registration" id="registration">
+        <div class="background-image"></div>
+        <div class="container">
+            <div class="box">
+                <form action="/HiToyz Design.html" id="form" class="form">
+                    <h2>Register</h2>
+                    <div class="form-control">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" placeholder="Enter username">
+                        <small>Error Message</small>
+                    </div>
+
+                    <div class="form-control">
+                        <label for="email">Email</label>
+                        <input type="text" id="email" placeholder="Enter email" />
+                        <small>Error Message</small>
+                    </div>
+
+                    <div class="form-control">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="Enter password" />
+                        <small>Error Message</small>
+                    </div>
+
+                    <div class="form-control">
+                        <label for="password2">Confirm Password</label>
+                        <input type="password" id="password2" placeholder="Enter password again" />
+                        <small>Error Message</small>
+                    </div>
+
+                    <div class="form-control">
+                        <label for="date">Date of Birth : </label>
+                        <input type="date" id="dob"/>
+                        <small>Error Message</small>
+                    </div>
+
+                    <div class="form-control-box">
+                        <input type="checkbox"id="agreement"/>
+                        <label for="agreement">I accept the Terms and Agreements</label>
+                        <small>Error Message</small>
+                    </div>
+
+                    <!-- <a class="btn" type="button" onclick="validateForm()">Submit</a> -->
+                    <button class="btn" type="submit" onclick="validateForm()">Submit</button>
+                </form>
+            </div>
+            
+        </div>
+
+    </section>
+
+    <section class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>HiToyz</h3>
+                <p>Has been established since 2019.</p>
+                <div class="share">
+                    <a href="#" class="fab fa-facebook-f"></a>
+                    <a href="#" class="fab fa-twitter"></a>
+                    <a href="#" class="fab fa-instagram"></a>
+                    <a href="#" class="fab fa-linkedin"></a>
+
+                </div>
+            </div>
+
+            <div class="box">
+                <h3>Contact Info</h3>
+                <p>Contact the web owner in the footer for valuable feedback, issue reporting, collaboration opportunities, and networking within the online community.</p>
+                
+                <a href="#" class="links"><i class="fas fa-phone"></i>0823-9775-7047</a>
+                <a href="#" class="links"><i class="fas fa-phone"></i>0823-9775-7047</a>
+                <a href="#" class="links"><i class="fas fa-envelope"></i>reagenpinontoan510@gmail.com</a>
+                <a href="#" class="links"><i class="fas fa-map-marker-alt"></i>Tanggerang, Indonesia - 15811</a>
+                
+            </div>
+
+        </div>
+
+    </section>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    
+    <script src="/Registration.js"></script>
+</body>
+</html>
