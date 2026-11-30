@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link 
+    rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" 
+    integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" 
+    crossorigin="anonymous" 
+    referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"/>
+
+    <title>HiToyz | Home</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/home.css">
+    
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">HiToyz</a>
+        <nav class="navbar">
+            <a href="index.html">home</a>
+            <a href="products.html">products</a>
+            <a href="gallery.html">gallery</a>
+            <a href="events.html">Event</a>
+            <a href="register.html">Register</a>
+        </nav>
+
+        <div class="icons">
+            <div class="fas fa-bars" id="menu-btn"></div>
+            <div class="fas fa-search" id="search-btn"></div>
+            <div class="fas fa-shopping-cart" id="cart-btn"></div>
+            <div class="fas fa-user" id="login-btn"></div>
+        </div>
+
+        <form action="" class="search-form">
+            <input type="search" id= "search-box " placeholder="search here...">
+            <label for="search-box" class="fas fa-search"></label>
+        </form>
+
+        <div class="shopping-cart">
+            <div class="box">
+                <i class="fas fa-trash"></i>
+                <img src="assets/images/cart-img-1.png" alt="" style="width: 20%; height: auto;">
+                <div class="content">
+                    <h3>Batman & Superman Figure</h3>
+                    <span class="price">Rp.750.000/-</span>
+                    <span class="quantity">qty : 1</span>
+                </div>
+            </div>
+
+            <div class="box">
+                <i class="fas fa-trash"></i>
+                <img src="assets/images/cart-img-2.png" alt="" style="width: 20%; height: auto;">
+                <div class="content">
+                    <h3>Himiko Toga Figure</h3>
+                    <span class="price">Rp.350.000/-</span>
+                    <span class="quantity">qty : 1</span>
+                </div>
+            </div>
+
+            <div class="box">
+                <i class="fas fa-trash"></i>
+                <img src="assets/images/cart-img-3.png" alt="" style="width: 20%; height: auto;">
+                <div class="content">
+                    <h3>Kyojuro Rengoku Figure</h3>
+                    <span class="price">Rp.300.000/-</span>
+                    <span class="quantity">qty : 1</span>
+                </div>
+            </div>
+            <div class="total">total : Rp.1.400.000/-</div>
+            <a href="#" class="btn">check out</a>
+        </div>
+
+        <form action="" class="login-form">
+            <h3>login now</h3>
+            <input type="email" placeholder="your email" class="box">
+            <input type="password" placeholder="your password" class="box">
+            <p>forget your password <a href="#">click here</a></p>
+            <p>don't have an account <a href="#">create now</a></p>
+            <input type="submit" value="login now" class="btn">
+        </form>
+
+    </header>
+
+    <!-- wordwrap -> alt + z -->
+
+    <section class="home" id="home">
+        <div class="content">
+            <h3>Unleash Your Inner <span>Toy Collector</span> with<span> HI-Toyz</span> !</h3>
+            <p>Where Toys Come Alive: Enchanting Local Collectors Since 2019</p>
+            <a href="products.html" class="btn">shop now</a>
+        </div>
+    </section>
+
+    <!-- Popular Products -->
+    <section class="products" id="products">
+        <h1 class="heading">Popular <span>products</span> </h1>
+        <div class="swiper product-slider">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide box">
+                    <img src="assets/images/figure-1.png" alt="">
+                    <h3>Luffy Figure</h3>
+                    <p>A charismatic and rubber-powered pirate captain with a straw hat, determined to become the King of the Pirates.</p>
+                    <div class="price">Rp.120.000/- -Rp.200.000/-</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+
+                <div class="swiper-slide box">
+                    <img src="assets/images/figure-2.png" alt="">
+                    <h3>Superman Figure</h3>
+                    <p> The iconic superhero with incredible strength, flight, and laser vision, dedicated to protecting the world from evil.</p>
+                    <div class="price">Rp.120.000/- -Rp.200.000/-</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+                
+                <div class="swiper-slide box">
+                    <img src="assets/images/figure-3.png" alt="">
+                    <h3>Goku Figure</h3>
+                    <p>A Saiyan warrior with unmatched power, who constantly trains to become stronger and defends Earth from formidable foes.</p>
+                    <div class="price">Rp.120.000/- -Rp.200.000/-</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+                
+                <div class="swiper-slide box">
+                    <img src="assets/images/figure-4.png" alt="">
+                    <h3>Teddy Bear Plushy</h3>
+                    <p>A cuddly and huggable stuffed animal, bringing comfort and joy with its soft fur and adorable presence.</p>
+                    <div class="price">Rp.120.000/- -Rp.200.000/-</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+
+                
+            </div>
+        </div>
+
+        <div class="swiper product-slider">
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide box">
+                    <img src="assets/images/figure-5.png" alt="">
+                    <h3>Night fury Figure</h3>
+                    <p>A sleek and mysterious dragon with jet-black scales, sharp teeth, and the ability to fly at incredible speeds.</p>
+                    <div class="price">Rp.120.000/- -Rp.200.000/-</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+
+                <div class="swiper-slide box">
+                    <img src="assets/images/figure-6.png" alt="">
+                    <h3>Light fury Figure</h3>
+                    <p>A graceful and enchanting dragon with shimmering white scales, capable of camouflaging itself and emitting a dazzling glow.</p>
+                    <div class="price">Rp.120.000/- -Rp.200.000/-</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+
+                <div class="swiper-slide box">
+                    <img src="assets/images/figure-7.png" alt="">
+                    <h3>Mandalorian Figure</h3>
+                    <p>A rugged and skilled bounty hunter adorned in Mandalorian armor, wielding powerful weapons and embarking on daring adventures.</p>
+                    <div class="price">Rp.120.000/- -Rp.200.000/-</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+
+                <div class="swiper-slide box">
+                    <img src="assets/images/figure-8.png" alt="" >
+                    <h3>Mandalorian & Blurg Figure</h3>
+                    <p>The iconic bounty hunter paired with a loyal and peculiar Blurg mount, ready for action-packed missions across the galaxy.</p>
+                    <div class="price">Rp.120.000/- -Rp.200.000/-</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="swiper product-slider">
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide box">
+                    <img src="assets/images/figure-9.png" alt="">
+                    <h3>Spiderman Figure</h3>
+                    <p>A nimble and agile superhero donning a red and blue suit, swinging through the city and fighting crime with spider-like abilities.</p>
+                    <div class="price">Rp.120.000/- -Rp.200.000/-</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+
+                <div class="swiper-slide box">
+                    <img src="assets/images/figure-10.png" alt="">
+                    <h3>Monster Figure</h3>
+                    <p>A fearsome and monstrous creature with menacing events, capturing the imagination with its unique design and terrifying presence.</p>
+                    <div class="price">Rp.120.000/- -Rp.200.000/-</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+
+                <div class="swiper-slide box">
+                    <img src="assets/images/figure-11.png" alt="">
+                    <h3>Coelacanth Figure</h3>
+                    <p>A prehistoric and rare fish brought to life in stunning detail, showcasing its distinctive lobed fins and ancient lineage.</p>
+                    <div class="price">Rp.120.000/- -Rp.200.000/-</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+
+                <div class="swiper-slide box">
+                    <img src="assets/images/figure-12.png" alt="" >
+                    <h3>Rex Stormtrooper figure</h3>
+                    <p>A formidable hybrid combining the iconic Stormtrooper armor with the leadership of Captain Rex, ready to defend the Galactic Empire with unwavering loyalty.</p>
+                    <div class="price">Rp.120.000/- -Rp.200.000/-</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="swiper product-slider">
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide box">
+                    <img src="assets/images/figure-13.png" alt="">
+                    <h3>Gaara Figure</h3>
+                    <p>A stoic and powerful ninja from the Naruto series, wielding sand manipulation abilities and donning his trademark gourd, representing his turbulent past and inner strength.
+                   </p>
+                    <div class="price">Rp.120.000/- -Rp.200.000/-</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+
+                <div class="swiper-slide box">
+                    <img src="assets/images/figure-14.png" alt="">
+                    <h3>Woman Superhero Figure</h3>
+                    <p>A strong and inspiring representation of female power, embodying courage, resilience, and justice in the face of adversity.</p>
+                    <div class="price">Rp.120.000/- -Rp.200.000/-</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+
+                <div class="swiper-slide box">
+                    <img src="assets/images/figure-15.png" alt="">
+                    <h3>Loki Figure</h3>
+                    <p>A mischievous and cunning god of mischief, dressed in his distinctive green and gold attire, ready to weave chaos and deception wherever he goes.</p>
+                    <div class="price">Rp.120.000/- -Rp.200.000/-</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+
+                <div class="swiper-slide box">
+                    <img src="assets/images/figure-16.png" alt="" >
+                    <h3>Deku & Stain action Figure</h3>
+                    <p>The iconic protagonist, Deku, alongside the enigmatic villain, Stain, representing the clash between justice and anarchy in the world of My Hero Academia.</p>
+                    <div class="price">Rp.120.000/- -Rp.200.000/-</div>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <a href="#" class="btn">add to cart</a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>HiToyz</h3>
+                <p>Has been established since 2019</p>
+                <div class="share">
+                    <a href="#" class="fab fa-facebook-f"></a>
+                    <a href="#" class="fab fa-twitter"></a>
+                    <a href="#" class="fab fa-instagram"></a>
+                    <a href="#" class="fab fa-linkedin"></a>
+
+                </div>
+            </div>
+
+            <div class="box">
+                <h3>contact info</h3>
+                <p>Contact the web owner in the footer for valuable feedback, issue reporting, collaboration opportunities, and networking within the online community.</p>
+                
+                <a href="#" class="links"><i class="fas fa-phone"></i>0823-9775-7047</a>
+                <a href="#" class="links"><i class="fas fa-phone"></i>0823-9775-7047</a>
+                <a href="#" class="links"><i class="fas fa-envelope"></i>reagenpinontoan510@gmail.com</a>
+                <a href="#" class="links"><i class="fas fa-map-marker-alt"></i>Tanggerang, Indonesia - 15811</a>
+                
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    
+    <script src="js/main.js"></script>
+    <script src="js/product-slider.js"></script>
+</body>
+</html>
